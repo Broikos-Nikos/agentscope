@@ -78,5 +78,5 @@ kept here because commit messages cite them like any other.
 | `APRE-F1` | low | fixed, tick 165 | npm run verify started a server and handed the same missing browser to every gate in turn |
 | `AREACH-F1` | low | fixed, tick 193 | The new list put data-entry on every row, which is the entry panel own hook |
 | `AFF-F1` | low | fixed, tick 226 | npm run capture resolves ffmpeg off PATH and asks for it only after the browser has launched |
-| `AHEAD-F2` | low | open | The headline in index.html is held against the build and against nothing else |
+| `AHEAD-F2` | low | fixed, tick 236 | The headline in index.html is held against the build and against nothing else |
 | `AFOLD-F1` | medium | open | The grid is 63 pixels onto the first screen at 1280 and off it at 390 |
