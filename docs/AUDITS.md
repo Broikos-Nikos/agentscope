@@ -5,7 +5,7 @@ Commit messages cite identifiers like `AGLIC-F1`. This is what they refer to.
 Three audit passes and the workspace sweeps. The passes were run by a separate
 agent against one assigned perspective, with no write access to this project.
 
-**28 findings, 17 closed, 11 open**, across the 3 perspectives that produced them.
+**29 findings, 17 closed, 12 open**, across the 3 perspectives that produced them.
 
 Held to the workspace queue this project is built from by
 `tools/check-audit-status.mjs`, which fails if a row here says anything the
@@ -61,10 +61,11 @@ Not a perspective and not an agent. Findings raised against this project while
 a class found somewhere else in the workspace was being swept across all eight,
 kept here because commit messages cite them like any other.
 
-15 findings, 12 closed.
+16 findings, 12 closed.
 
 | id | severity | status | finding |
 |---|---|---|---|
+| `ASRC-F1` | medium | open | The live page has no link to the repository it is about. Measured on the eleven live pages at tick 257: five have none, and four of those five carry no anchor at all. A visitor who arrives from a card or a search result cannot reach the code the page is an argument about. |
 | `AREL-F1` | high | fixed, tick 195 | The project due to publish had neither a Pages workflow nor a publish document |
 | `ACAP-F1` | medium | fixed, tick 223 | capture.mjs hands the committed GIF to ffmpeg and closes its browser outside a finally |
 | `ACON-F1` | medium | fixed, tick 176 | Six mode buttons are bounded at 1.27:1 |
