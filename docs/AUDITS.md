@@ -5,7 +5,7 @@ Commit messages cite identifiers like `AGLIC-F1`. This is what they refer to.
 Three audit passes and the workspace sweeps. The passes were run by a separate
 agent against one assigned perspective, with no write access to this project.
 
-**29 findings, 17 closed, 12 open**, across the 3 perspectives that produced them.
+**30 findings, 19 closed, 11 open**, across the 3 perspectives that produced them.
 
 Held to the workspace queue this project is built from by
 `tools/check-audit-status.mjs`, which fails if a row here says anything the
@@ -61,7 +61,7 @@ Not a perspective and not an agent. Findings raised against this project while
 a class found somewhere else in the workspace was being swept across all eight,
 kept here because commit messages cite them like any other.
 
-16 findings, 12 closed.
+16 findings, 13 closed.
 
 | id | severity | status | finding |
 |---|---|---|---|
@@ -81,3 +81,11 @@ kept here because commit messages cite them like any other.
 | `AFF-F1` | low | fixed, tick 226 | npm run capture resolves ffmpeg off PATH and asks for it only after the browser has launched |
 | `AHEAD-F2` | low | fixed, tick 236 | The headline in index.html is held against the build and against nothing else |
 | `AFOLD-F1` | medium | open | The grid is 63 pixels onto the first screen at 1280 and off it at 390 |
+
+## Auditor round 6, 2026-12-25: every count disagreed with its own rows
+
+1 finding, 1 closed.
+
+| id | severity | status | finding |
+|---|---|---|---|
+| `ACNT-F1` | low | fixed, tick 262 | The header said 29 findings, 17 closed, 12 open and the rows under it were 29, 18 closed and 11 open, and the section counts were out as well. Every count here was prose nobody read: `check-audit-status` matched each row to the queue and never looked at the sentence above them. Found by the auditor across six published lists at once, none of which agreed with itself. The gate computes every count from the rows it stands over now, and fails on a header off by one, a section count off by one, and a row moved between sections. |
