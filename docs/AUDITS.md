@@ -65,7 +65,7 @@ kept here because commit messages cite them like any other.
 
 | id | severity | status | finding |
 |---|---|---|---|
-| `ASRC-F1` | medium | open | The live page has no link to the repository it is about. Measured on the eleven live pages at tick 257: five have none, and four of those five carry no anchor at all. A visitor who arrives from a card or a search result cannot reach the code the page is an argument about. |
+| `ASRC-F1` | medium | open | The live page has no link to the repository it is about. Measured on all sixteen live pages at tick 258, after the auditor corrected an eleven that was the number of published audit lists rather than of live pages: five have no link to the repository, and four of those five carry no anchor at all. agentscope, chunkline, evalkit and watch-it-think have none; tokenlab has one anchor and it is not to GitHub. A visitor who arrives from a card or a search result cannot reach the code the page is an argument about. |
 | `AREL-F1` | high | fixed, tick 195 | The project due to publish had neither a Pages workflow nor a publish document |
 | `ACAP-F1` | medium | fixed, tick 223 | capture.mjs hands the committed GIF to ffmpeg and closes its browser outside a finally |
 | `ACON-F1` | medium | fixed, tick 176 | Six mode buttons are bounded at 1.27:1 |
